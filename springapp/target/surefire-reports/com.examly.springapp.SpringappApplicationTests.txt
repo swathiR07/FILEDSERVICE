@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: com.examly.springapp.SpringappApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 78, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 3.242 s <<< FAILURE! - in com.examly.springapp.SpringappApplicationTests
+com.examly.springapp.SpringappApplicationTests.Day12_testGetTasksByStatus  Time elapsed: 0.005 s  <<< FAILURE!
+java.lang.AssertionError: JSON path "$[0].title" expected:<JPQL Task> but was:<Sample Task>
+	at com.examly.springapp.SpringappApplicationTests.Day12_testGetTasksByStatus(SpringappApplicationTests.java:1034)
+
